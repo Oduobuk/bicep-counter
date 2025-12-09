@@ -1,9 +1,9 @@
-Hello
+A simple biceps curl counter app based on mediapipe/opencv, human pose estimation. 
 
 *Important*
-All you need to do is, run in a coding editor (for example in cursor)
-But you got to rename the extension to bicepcounter.ipynb (its curently py), then run all. 
+- All you need to do is, run in a coding editor (for example in cursor), but  you got to rename the extension to bicepcounter.ipynb (its curently py), then run all. 
 Or run as a Jupyter Notebook (ask AI how)
+- you'll also need to run the dependencies
 
 Once you run it, it should open up a video/webcam of you. 
 It actually defaults to my iPhone if I'm on the same network, but if you disconnect that, and restart it, should run on your webcam
